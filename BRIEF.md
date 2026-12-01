@@ -1,22 +1,11 @@
-# OncoTimeline — Teammate Brief (Presenter & Clinical Advisor)
+# Join team tsukurad — Presenter & Clinical Advisor wanted
 
-We are looking for someone to present our project in English at the RSNA 2026 Vibe Coding Hackathon, and a clinician (radiology or oncology) to share ideas on how to make it more useful in real practice. The team lead is a radiologist; one person can take both roles. Submission is due Dec 2, 11:00 AM US Central.
+We're looking for **1–2 teammates** for the RSNA 2026 Vibe Coding Hackathon. **No coding needed.** One person can take both roles. The team lead is a radiologist.
 
-**Try the demo (mock data):** https://sojin25.github.io/oncotimeline-demo/
+- **Presenter:** present our project in English if we are a finalist (Dec 2, 14:00 — 5-minute talk + 2-minute Q&A)
+- **Clinical advisor (radiology or oncology):** share ideas on how to make it more useful in real practice (about 1 hour)
 
-## What we're building
-
-A tool that lets a radiologist grasp a patient's whole story in seconds — not only the images, but prior reports, pathology, clinic notes, blood tests and medications, on one timeline. Radiologists read images in context, and today that context is scattered across separate screens.
-
-What already works (the demo above uses mock data; real data is being connected now):
-
-- One timeline per patient with lanes for imaging, reports, pathology, diagnosis, visits, lab trends (e.g. CEA as a sparkline) and medication periods
-- Bottom-left shows the image (two side by side when comparing); bottom-right shows the report or note
-- Shift-click several items, press **Summarize**, and an LLM (Claude) returns a structured table and a summary where every sentence links back to its source item
-- **AI Focus**: select an item, and related items light up with a short note on what to look at
-- Suggestions from the AI appear in a separate amber box, every time with the caption "AI-generated suggestion. Not medical advice. Verify with the source record."
-
-All data is synthetic or de-identified: the SIIM hackathon mock patients, Synthea patients, and synthetic clinic records we added for three patients (clearly labelled). The full app runs entirely on one laptop (local FHIR and DICOMweb servers).
+**How to join:** request to join team **tsukurad** on the [Hackathon Hub](https://hackathon.rsna.org/), or message the team lead on the hackathon Slack. Submission (and the team roster) locks Dec 2, 11:00 AM US Central.
 
 ## Roles we need
 
@@ -27,7 +16,27 @@ No coding is needed for either role. One person can take both.
 | Presenter | Polish the demo script below in your own words, rehearse once with the live app, present on Dec 2 at 14:00 if we are a finalist (5-minute talk + 2-minute Q&A) | About 1 hour before + the session | Comfortable presenting in English; clinical background is a plus |
 | Clinical advisor | Try the app on 3 demo patients and tell us what would make it more useful in your daily work: what to show first, what is missing, what gets in the way (starter questions below) | About 1 hour, Dec 1 | Radiologist, oncologist, resident, or other clinician |
 
-The app and code are built by the team lead with AI coding agents; you don't need to install anything — open the demo link, or we can screen-share or you can use the lead's laptop.
+The app and code are built by the team lead with AI coding agents; you don't need to install anything.
+
+## What we're building
+
+A tool that lets a radiologist grasp a patient's whole story in seconds — not only the images, but prior reports, pathology, clinic notes, blood tests and medications, on one timeline. Radiologists read images in context, and today that context is scattered across separate screens.
+
+What already works (real data is being connected now):
+
+- One timeline per patient with lanes for imaging, reports, pathology, diagnosis, visits, lab trends (e.g. CEA as a sparkline) and medication periods
+- Bottom-left shows the image (two side by side when comparing); bottom-right shows the report or note
+- Shift-click several items, press **Summarize**, and an LLM (Claude) returns a structured table and a summary where every sentence links back to its source item
+- **AI Focus**: select an item, and related items light up with a short note on what to look at
+- Suggestions from the AI appear in a separate amber box, every time with the caption "AI-generated suggestion. Not medical advice. Verify with the source record."
+
+All data is synthetic or de-identified: the SIIM hackathon mock patients, Synthea patients, and synthetic clinic records we added for three patients (clearly labelled). The full app runs entirely on one laptop (local FHIR and DICOMweb servers).
+
+## Want to see it first? (optional)
+
+A clickable demo with mock data runs in your browser, no sign-in: https://sojin25.github.io/oncotimeline-demo/
+
+Try: open Andy → click a timeline item → "Compare the two PET/CT scans side by side" → AI Focus → Shift-click a few items → Summarize.
 
 ## Starter questions for the clinical advisor
 
@@ -40,7 +49,7 @@ The imaging and reports come from the SIIM dataset; the visits, labs and medicat
 - **Suggestions box:** is the caption strong enough, and are the example suggestions phrased as things to verify rather than advice?
 - **Summaries:** does a 5–8 line course summary contain what a radiologist actually wants before reading a follow-up scan? What is missing?
 
-(The demo above uses simplified mock versions of these patients; the real records are shown in the full app.)
+(The demo uses simplified mock versions of these patients; the real records are shown in the full app.)
 
 ## Demo script draft (5-minute talk + 2-minute Q&A)
 
@@ -54,10 +63,8 @@ If we are among the 10 finalists, each team gets 9 minutes on stage (5-minute ta
 
 ## Rules and access
 
-- **Advising or presenting needs no key and no setup.** Use the demo link, or we screen-share.
+- **Advising or presenting needs no key and no setup.** We screen-share or meet in the Hackathon space.
 - **If you want to run the full app yourself:** sign the SIIM Hackathon participant agreement and request your own SIIM API key (keys are personal and cannot be shared). We will share the code repository on GitHub; you rebuild the local data with your own key using the seed command.
 - **Never share keys.** They live only in your own `.env` file, never in chat, code or GitHub.
 - **No real patient data**, ever. Everything in the app is synthetic or de-identified.
 - **Credit:** you will be listed as a team member on the project page.
-
-**How to join:** request to join team **tsukurad** on the [Hackathon Hub](https://hackathon.rsna.org/), or message the team lead on the hackathon Slack.
