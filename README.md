@@ -8,7 +8,7 @@ OncoTimeline helps radiologists grasp a patient's whole story in seconds: imagin
 
 - This page **replays AI answers recorded earlier** from Claude Sonnet 5.5 (notes structured by Claude Haiku 5.5). Questions that were not recorded get a short notice. No server, no API keys.
 - Data: SIIM Hackathon mock patients plus clearly labelled synthetic clinic records. No real patient data.
-- Press **Auto demo** (top right) for a 70-second guided tour, or try it yourself: open **Andy** → click a citation → Shift-click lane names → **Summarize** → ask a question.
+- Press **Watch the 70-second demo** for a guided tour, or try it yourself: search all patients ("Patients with lung cancer who had a PET/CT") → open **Andy** → click a citation → Shift-click lane names → **Summarize** → ask a question.
 - The full app (local FHIR R5 + DICOMweb servers, live AI with Claude, OpenAI or a local open-weight model) is in a separate repository.
 
 Not for clinical use. Hackathon projects are experiments built in days.
