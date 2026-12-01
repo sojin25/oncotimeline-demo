@@ -9,5 +9,6 @@ OncoTimeline helps radiologists grasp a patient's whole story in seconds: imagin
 - This page runs on **mock data only**. No real patient data, no server, no API keys.
 - Try: open Andy → click a timeline item → "Compare the two PET/CT scans side by side" → AI Focus → Shift-click a few items → Summarize.
 - The full app (FHIR R5 + DICOMweb servers, Claude API) is developed in a separate repository.
+- Want to join the team? See the [teammate brief](BRIEF.md).
 
 Not for clinical use. Hackathon projects are experiments built in days.
